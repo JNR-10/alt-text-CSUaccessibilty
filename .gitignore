@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+alt/
+.venv/
+env/
+
+# Uploaded files & job data
+uploads/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Ollama / model cache
+*.bin
+*.pt
+*.safetensors
+
+# Misc
+.qodo/
+.env
